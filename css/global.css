@@ -144,3 +144,10 @@ body { background-color: var(--bg-color); color: var(--text-dark); }
     transition: all 0.2s ease;
 }
 
+
+/* Navegação geral: foco visível e estados sem movimento. */
+.nav-home,.nav-links-vertical a,.sub-nav a,.arrow-btn{transition:none}
+.nav-home:focus-visible,.nav-links-vertical a:focus-visible,.arrow-btn:focus-visible{outline:3px solid #215c92;outline-offset:3px}
+.nav-links-vertical a[aria-current="page"]{text-decoration:underline;text-underline-offset:4px;font-weight:700}
+.arrow-btn:hover{transform:none;text-decoration:underline}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}

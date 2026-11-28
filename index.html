@@ -1,39 +1,27 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Guia de UX para TEA</title>
-    <!-- Importando APENAS o Global e o Home -->
-    <link rel="stylesheet" href="css/global.css">
-    <link rel="stylesheet" href="css/home.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guia de UX para TEA</title>
+<meta name="description" content="Orientações práticas para o desenvolvimento e a avaliação de interfaces acessíveis a pessoas autistas.">
+<link rel="stylesheet" href="css/global.css"><link rel="stylesheet" href="css/home.css">
 </head>
 <body class="home-page">
-    <main class="home-container">
-        <header>
-            <h1>Guia de UX para o Desenvolvimento de Sistemas Acessíveis<br>a Pessoas com Transtorno do Espectro Autista (TEA)</h1>
-        </header>
-
-        <nav class="grid-menu">
-            <a href="diretrizes/introducao.html" class="card card-red">
-                <h2>Diretrizes<br>Fundamentais</h2>
-            </a>
-            <a href="heuristicas/introducao.html" class="card card-purple">
-                <h2>Heurísticas de<br>Usabilidade</h2>
-            </a>
-            <a href="niveis/introducao.html" class="card card-green">
-                <h2>Níveis do<br>TEA</h2>
-            </a>
-            <a href="#artefatos" class="card card-blue">
-                <h2>Artefatos de<br>Design</h2>
-            </a>
-        </nav>
-
-        <footer>
-            <p>Este guia pode ser utilizado de forma sequencial ou modular, conforme o contexto do projeto e o nível de maturidade da equipe.</p>
-        </footer>
-    </main>
-    <script src="script.js"></script>
-</body>
-</html>
+<a class="skip-link" href="#secoes">Ir para as seções do guia</a>
+<main class="home-container" id="conteudo">
+<header class="home-header">
+<p class="home-kicker">Guia de consulta para profissionais de tecnologia</p>
+<h1>Guia de UX para o Desenvolvimento de Sistemas Acessíveis a Pessoas com Transtorno do Espectro Autista (TEA)</h1>
+<p class="home-lead">Orientações práticas para considerar as necessidades de pessoas autistas na definição de requisitos, no desenvolvimento e na avaliação de interfaces digitais.</p>
+</header>
+<section aria-labelledby="secoes" class="home-sections">
+<h2 id="secoes" tabindex="-1">Escolha uma seção do guia</h2>
+<p class="home-instruction">Consulte qualquer seção conforme a necessidade do projeto. Não é preciso seguir uma ordem.</p>
+<nav class="grid-menu" aria-label="Seções do guia">
+<a href="diretrizes/introducao.html" class="card card-red"><h3>Diretrizes Fundamentais</h3><p>Conheça os seis princípios que orientam as decisões de desenvolvimento.</p><span class="card-action">Consultar diretrizes <span aria-hidden="true">→</span></span></a>
+<a href="heuristicas/introducao.html" class="card card-purple"><h3>Heurísticas de Usabilidade</h3><p>Utilize as dez heurísticas adaptadas para identificar possíveis problemas nas interfaces.</p><span class="card-action">Consultar heurísticas <span aria-hidden="true">→</span></span></a>
+<a href="niveis/introducao.html" class="card card-green"><h3>Níveis do TEA</h3><p>Conheça diferentes necessidades de suporte e possíveis adaptações de interface.</p><span class="card-action">Consultar níveis do TEA <span aria-hidden="true">→</span></span></a>
+<a href="artefatos/introducao.html" class="card card-blue"><h3>Artefatos de Design</h3><p>Aprenda a utilizar cinco grupos de artefatos de apoio à elicitação e à análise de requisitos, com exemplos práticos.</p><span class="card-action">Consultar artefatos <span aria-hidden="true">→</span></span></a>
+</nav></section>
+<footer class="home-footer"><h2>Como utilizar o guia?</h2><p>As seções podem ser usadas de forma independente ou combinada. As recomendações são uma base de projeto e devem ser consideradas conforme o contexto e as necessidades reais dos usuários.</p></footer>
+</main></body></html>
