@@ -1,0 +1,21 @@
+/* Menu lateral compartilhado: abertura independente e página atual explícita. */
+.sidebar .nav-section{min-width:0;--menu-ink:#662626;--menu-soft:#ffe4e4;--menu-dark:#772d2d;--menu-hover:#f5d2d2}
+.sidebar .nav-purple{--menu-ink:#482866;--menu-soft:#f0e5fc;--menu-dark:#583479;--menu-hover:#e5d5f4}
+.sidebar .nav-green{--menu-ink:#214c31;--menu-soft:#e5f2e9;--menu-dark:#28583b;--menu-hover:#d7eadf}
+.sidebar .nav-blue{--menu-ink:#214d6a;--menu-soft:#e5f1fa;--menu-dark:#255979;--menu-hover:#d5e7f4}
+.sidebar .nav-group-heading{display:flex;align-items:center;gap:2px;min-width:0;border-radius:8px}
+.sidebar .nav-group-heading .section-link{flex:1;min-width:0;padding:10px 9px;overflow-wrap:anywhere;line-height:1.4}
+.sidebar .section-current .nav-group-heading{background:var(--menu-soft);border-left:3px solid var(--menu-dark)}
+.sidebar .section-current .section-link{color:var(--menu-ink);font-weight:700}
+.sidebar .nav-toggle{display:flex;align-items:center;justify-content:center;flex:0 0 44px;height:44px;min-height:44px;border:1px solid #dedede;border-radius:7px;background:#fff;color:#414951;cursor:pointer;transition:none;margin:2px 0}
+.sidebar .nav-toggle:hover{background:var(--menu-hover);border-color:var(--menu-dark)}
+.sidebar .nav-chevron{width:9px;height:9px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+.sidebar .nav-toggle[aria-expanded=true] .nav-chevron{transform:translateY(2px) rotate(225deg)}
+.sidebar .nav-toggle:focus-visible{outline:3px solid #215c92;outline-offset:2px}
+.sidebar .nav-section .sub-nav[hidden]{display:none!important}
+.sidebar .nav-section .sub-nav{margin:5px 0 2px 12px;padding-left:8px;gap:4px;min-width:0}
+.sidebar .nav-section .sub-nav a{font-size:.875rem;line-height:1.4;min-height:40px;padding:8px 10px;overflow-wrap:anywhere;color:#414951;font-weight:500}
+.sidebar .nav-section .section-link:hover,.sidebar .nav-section .sub-nav a:hover{background:var(--menu-hover);color:var(--menu-ink);text-decoration:underline}
+.sidebar .nav-section a[aria-current=page],.sidebar .nav-section a[aria-current=page]:hover{background:var(--menu-soft);color:var(--menu-ink);border:0;box-shadow:inset 3px 0 0 var(--menu-dark);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.sidebar .nav-section a[aria-current=page]:focus-visible{outline:3px solid #215c92;outline-offset:3px}
+@media(max-width:760px){.sidebar .nav-links-vertical{display:flex;flex-direction:column;align-items:stretch;width:100%;gap:7px}.sidebar .nav-section{flex-basis:auto;width:100%}.sidebar .nav-section .sub-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-left:9px}.sidebar .nav-section .sub-nav a{font-size:.875rem}.sidebar .nav-group-heading .section-link{padding:9px 12px}}

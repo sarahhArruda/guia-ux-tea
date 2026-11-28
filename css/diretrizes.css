@@ -1,171 +1,32 @@
-/* Layout da área central para páginas internas */
-.page-interna { display: block; align-items: stretch; }
-
-.main-content {
-    flex: 1;
-    padding: 60px 40px;
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-}
-
-.content-container {
-    max-width: 800px;
-    width: 100%;
-    text-align: left;
-}
-
-/* Títulos e Textos Base */
-.title-box { padding: 20px; border-radius: 20px; text-align: center; margin-bottom: 40px; }
-.title-box h1 { font-size: 26px; font-weight: 700; }
-
-.text-content p { font-size: 16px; line-height: 1.6; margin-bottom: 25px; color: var(--text-dark); }
-
-/* Caixa de Avisos da Introdução */
-.warning-box { padding: 30px 40px; border-radius: 20px; margin-top: 40px; }
-.warning-box ul { list-style-type: disc; padding-left: 20px; }
-.warning-box li { font-size: 16px; line-height: 1.6; margin-bottom: 15px; color: var(--red-darkest); }
-.warning-box li:last-child { margin-bottom: 0; }
-
-/* Lista de Diretrizes (Pílulas) */
-.guidelines-list { display: flex; flex-direction: column; gap: 50px; }
-.guideline-item { display: flex; flex-direction: column; gap: 15px; }
-
-.pill-title {
-    padding: 15px 30px;
-    border-radius: 50px;
-    display: inline-block;
-    align-self: flex-start;
-    margin-bottom: 10px;
-}
-.pill-title h2 { font-size: 18px; font-weight: 700; margin: 0; }
-
-.guideline-quote {
-    font-style: italic; color: var(--text-dark); font-size: 16px;
-    padding-left: 20px; border-left: 4px solid var(--red-light);
-}
-
-.guideline-implications { background-color: #fafafa; padding: 20px; border-radius: 12px; border: 1px solid #eaeaea; }
-.guideline-implications strong { color: var(--red-darkest); font-size: 16px; display: block; margin-bottom: 10px; }
-.guideline-implications ul { list-style-type: none; }
-.guideline-implications li { font-size: 15px; color: var(--text-dark); margin-bottom: 8px; position: relative; padding-left: 15px; }
-.guideline-implications li::before { content: "•"; color: var(--red-light); position: absolute; left: 0; font-weight: bold; font-size: 18px; }
-
-/* =========================================
-   Estilos do Menu de Diretrizes (Pílulas)
-   ========================================= */
-
-.guidelines-menu {
-    display: flex;
-    flex-direction: column;
-    align-items: center; /* Centraliza as pílulas horizontalmente */
-    gap: 15px; /* Espaço entre as pílulas */
-    margin: 40px 0;
-}
-
-.pill-link {
-    width: 100%;
-    max-width: 600px; /* Limita a largura para ficar elegante */
-    padding: 12px 25px;
-    border-radius: 50px; /* Bordas totalmente arredondadas */
-    text-decoration: none;
-    font-size: 18px;
-    font-weight: 700;
-    text-align: center;
-    transition: all 0.2s ease;
-    border: 2px solid transparent;
-}
-
-.pill-link:hover {
-    transform: scale(1.02); /* Aumenta levemente ao passar o mouse */
-    border-color: var(--red-darkest); /* Adiciona uma borda fina no hover */
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-}
-/* =========================================
-   Estilos do Accordion de Diretrizes
-   ========================================= */
-
-.guidelines-accordion {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 15px;
-    margin: 40px 0;
-    width: 100%;
-}
-
-.guideline-item {
-    width: 100%;
-    max-width: 650px;
-}
-
-/* Esconde a setinha preta padrão do navegador */
-.guideline-item summary::-webkit-details-marker {
-    display: none;
-}
-.guideline-item summary {
-    list-style: none; /* Para o Firefox */
-}
-
-/* O botão em formato de pílula */
-.pill-link {
-    display: block;
-    width: 100%;
-    padding: 12px 25px;
-    border-radius: 50px;
-    text-decoration: none;
-    font-size: 18px;
-    font-weight: 700;
-    text-align: center;
-    cursor: pointer;
-    transition: background-color 0.2s ease;
-    border: 1px solid transparent;
-}
-
-.pill-link:hover {
-    background-color: #ff9999; /* Um vermelho ligeiramente mais claro no hover */
-}
-
-/* Quando a pílula está aberta, tira a borda arredondada de baixo para conectar com a caixa */
-details[open] .pill-link {
-    border-bottom-left-radius: 0;
-    border-bottom-right-radius: 0;
-    border: 1px solid var(--red-light);
-}
-
-/* O conteúdo expandido */
-.accordion-content {
-    background-color: #fff5f5; /* Um vermelho bem clarinho e suave */
-    border: 1px solid var(--red-light);
-    border-top: none; /* Tira a borda de cima para emendar com o título */
-    border-bottom-left-radius: 20px;
-    border-bottom-right-radius: 20px;
-    padding: 25px 30px;
-    text-align: left;
-}
-
-.accordion-content .quote {
-    font-size: 16px;
-    margin-bottom: 20px;
-    line-height: 1.5;
-}
-
-.accordion-content .implications-title {
-    margin-bottom: 10px;
-}
-
-.accordion-content ul {
-    list-style-type: disc;
-    padding-left: 20px;
-}
-
-.accordion-content li {
-    font-size: 15px;
-    line-height: 1.5;
-    margin-bottom: 10px;
-    font-weight: 700;
-}
-.sidebar .sub-nav a:hover {
-    background-color: var(--red-light);
-    color: var(--red-darkest);
-}
+/* Diretrizes Fundamentais — revisão TCC. Estilos restritos a esta seção. */
+:root{--directive-ink:#390000;--directive-tint:#fff5f5;--directive-soft:#ffe4e4;--directive-line:#e8b5b5;--directive-strong:#ff8585}
+.page-interna{line-height:1.65}
+.sidebar{flex:0 0 250px;gap:24px;padding:28px 18px}
+.nav-home,.nav-links-vertical a{min-height:44px;display:flex;align-items:center;line-height:1.4;transition:none}
+.nav-home{justify-content:center}
+.nav-links-vertical{gap:9px}.nav-links-vertical a[aria-current="page"]{font-weight:700;color:var(--directive-ink);text-decoration:underline;text-underline-offset:4px;background:#ffe4e4;border-left:3px solid #a73838}
+.nav-links-vertical .nav-unavailable{display:block;padding:12px 16px;font-size:14px;color:#555;line-height:1.45}
+.main-content{flex:1;min-width:0;padding:44px 36px 56px;display:flex;justify-content:center;align-items:flex-start}
+.content-container{width:100%;max-width:800px;text-align:left;min-width:0}
+.title-box{padding:22px 24px;border-radius:16px;margin-bottom:26px;text-align:left;background:var(--directive-soft);border:1px solid var(--directive-line);border-left:6px solid #b84f4f}
+.title-box h1{font-size:clamp(1.5rem,2.5vw,1.875rem);line-height:1.3;font-weight:700;color:var(--directive-ink)}
+h2{font-size:1.125rem;line-height:1.4;color:var(--directive-ink);margin:0 0 8px;font-weight:700}
+.text-content p{margin-bottom:20px;font-size:1rem;line-height:1.7;max-width:72ch}
+.text-content h2:not(:first-child){margin-top:24px}
+.warning-box{background:var(--directive-tint);border:1px solid var(--directive-line);padding:20px 24px;border-radius:12px;margin:26px 0 0}
+.warning-box p{line-height:1.7}
+.list-instruction{max-width:74ch;color:#454545;margin-bottom:22px}
+.guidelines-accordion{display:flex;flex-direction:column;gap:12px;width:100%}
+.guideline-item{width:100%;border:1px solid var(--directive-line);border-radius:14px;scroll-margin-top:16px;background:#fff;overflow:visible}
+summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+.pill-link{display:flex;align-items:center;gap:12px;padding:17px 20px;min-height:64px;border-radius:13px;text-align:left;background:var(--directive-soft);color:var(--directive-ink);font-size:1rem;font-weight:700;line-height:1.45}
+.pill-link:hover{background:#ffd6d6}.directive-number{align-self:flex-start}.directive-title{flex:1;min-width:0}.expansion-indicator{display:flex;align-items:center;gap:6px;font-size:.8125rem;font-weight:400;flex-shrink:0}.when-open{display:none}
+.guideline-item[open] .pill-link{border-bottom:1px solid var(--directive-line);border-radius:13px 13px 0 0;background:var(--directive-tint)}
+.guideline-item[open] .when-closed{display:none}.guideline-item[open] .when-open{display:inline}.guideline-item[open] .expansion-indicator svg{transform:rotate(180deg)}
+.accordion-content{padding:24px;display:flex;flex-direction:column;gap:22px;border-radius:0 0 13px 13px;line-height:1.7}
+.accordion-content p,.accordion-content li{font-size:1rem;font-weight:400;line-height:1.7;color:#252525;overflow-wrap:break-word}.accordion-content .principle{font-weight:600}.accordion-content ul{padding-left:23px}.accordion-content li+li{margin-top:8px}.guiding-question{padding:16px 18px;background:var(--directive-tint);border-left:4px solid #b84f4f;border-radius:0 8px 8px 0}
+.references-section{margin-top:36px;padding-top:24px;border-top:1px solid #ddd}.references-section>p{color:#555;font-size:.9375rem;margin-bottom:10px}.reference-disclosure{border:1px solid #ddd;border-radius:10px}.reference-disclosure summary{padding:12px 16px;min-height:44px;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:8px;color:#333}.reference-disclosure[open]>summary{border-bottom:1px solid #ddd}.reference-disclosure[open]>summary .small-chevron{transform:rotate(180deg)}.reference-disclosure ul{padding:16px 24px 16px 38px;font-size:.9375rem;line-height:1.6;overflow-wrap:anywhere}.reference-disclosure li+li{margin-top:12px}.reference-disclosure a{color:#783131;text-decoration:underline;text-underline-offset:2px}.reference-disclosure.additional{margin:0 14px 14px}
+.nav-arrows{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;padding-top:20px}.arrow-btn{min-height:44px;display:inline-flex;align-items:center;gap:9px;padding:10px 16px;line-height:1.45;border:1px solid #ddd;transition:none}.arrow-btn:hover{transform:none;text-decoration:underline}.btn-red{background:var(--directive-soft);border-color:var(--directive-line);color:var(--directive-ink)}.btn-red:hover{background:#ffd6d6}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #215c92;outline-offset:3px}.skip-link{position:absolute;left:12px;top:8px;z-index:10;padding:12px 16px;color:#fff;background:#215c92;border-radius:6px;transform:translateY(-160%)}.skip-link:focus{transform:none}.preview-note{font-size:.875rem;color:#555;line-height:1.5;margin-top:4px}
+@media(max-width:760px){.layout-wrapper{display:block}.sidebar{position:static;width:100%;height:auto;overflow:visible;padding:14px 16px;border-right:0;border-bottom:1px solid #ddd;gap:10px}.nav-home{align-self:flex-start;padding:8px 14px}.nav-links-vertical{display:flex;flex-direction:row;flex-wrap:wrap;align-items:flex-start;gap:6px}.nav-links-vertical .nav-group{flex-basis:100%}.nav-links-vertical .nav-group .sub-nav{margin-top:4px}.nav-links-vertical a{padding:9px 12px;font-size:.9375rem}.nav-links-vertical .nav-unavailable{padding:9px 12px}.main-content{padding:24px 16px 36px}.title-box{padding:17px 16px;margin-bottom:20px}.pill-link{padding:14px 12px;gap:8px}.expansion-indicator .when-closed,.expansion-indicator .when-open{display:none!important}.accordion-content{padding:18px 16px}.warning-box{padding:16px}.guiding-question{padding:14px}.nav-arrows{margin-top:24px}.reference-disclosure ul{padding:14px 15px 14px 31px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
